@@ -1,0 +1,33 @@
+{
+ "n": 3359,
+ "name": "Graphs & Coordinates Study Coach",
+ "function": "plans a friendly study routine for coordinate points: sessions, exercises, review and streak goal",
+ "palette": "#22d3ee",
+ "layout": "orbit",
+ "port": 33590,
+ "defaults": [
+  4.0,
+  20.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  1.33,
+  32.0,
+  20.0,
+  16.0
+ ],
+ "inputs": [
+  "Sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Hours per week",
+  "Exercises per week",
+  "Review minutes/week",
+  "4-week streak goal (sessions)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 14 V96 H108 M24 78 #22d3ee48 78 56 34 96 26\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"7\"/></svg>"
+}
